@@ -32,13 +32,13 @@ const Hero = () => {
         </div>
 
         <h1 className='font-poppins font-semibold ss:text-[42px] text-[42px] text-white ss:leading-[80px] leading-[75px] w-full'>
-          Laptop Repair Services
+          Repair Service Center
         </h1>
 
         <p className={`${styles.paragraph} max-w-[470px] mt-5`}>
           We provide professional mobile and laptop repair services including 
           screen replacement, battery replacement, charging port repair, 
-          software installation, and data recovery. Fast service by experienced technicians.
+          software installation, and Accessories. Fast service by experienced technicians.
         </p>
 
       </div>
